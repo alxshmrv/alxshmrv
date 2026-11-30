@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="alxshmrv — AI-native software engineer">
-  <title>alxshmrv — AI-native software engineer</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="alxshmrv — Go backend engineer">
+  <title>alxshmrv — Go backend engineer</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#070a14"/>
@@ -135,12 +135,11 @@
 
     <!-- code brackets, right -->
     <g class="mono" font-size="15" fill="#8b93b8" opacity="0.7">
-      <text x="950" y="120"><tspan fill="#f472b6">async</tspan> <tspan fill="#22d3ee">Task</tspan> Ship()</text>
-      <text x="950" y="145">{</text>
-      <text x="970" y="170"><tspan fill="#8b7cff">await</tspan> ai.Plan();</text>
-      <text x="970" y="195"><tspan fill="#8b7cff">await</tspan> me.Build();</text>
-      <text x="970" y="220"><tspan fill="#8b7cff">await</tspan> prod.Deploy();</text>
-      <text x="950" y="245">}</text>
+      <text x="950" y="132"><tspan fill="#f472b6">func</tspan> Ship() <tspan fill="#22d3ee">error</tspan> {</text>
+      <text x="970" y="157"><tspan fill="#8b7cff">go</tspan> ai.Review()</text>
+      <text x="970" y="182">me.Build()</text>
+      <text x="970" y="207"><tspan fill="#8b7cff">return</tspan> prod.Deploy()</text>
+      <text x="950" y="232">}</text>
     </g>
 
     <!-- scanline sweep -->
@@ -152,24 +151,24 @@
       <g class="fadeup d2" filter="url(#softGlow)">
         <text class="sans title" x="600" y="196" fill="url(#title)">alxshmrv</text>
       </g>
-      <text class="mono sub fadeup d3" x="600" y="244">AI-native software engineer<tspan class="cursor" fill="#22d3ee">_</tspan></text>
+      <text class="mono sub fadeup d3" x="600" y="244">Go backend engineer<tspan class="cursor" fill="#22d3ee">_</tspan></text>
     </g>
 
     <!-- chips -->
     <g class="fadeup d4 mono chip">
-      <g transform="translate(385 278)">
-        <rect width="90" height="32" rx="16" fill="#8b7cff" fill-opacity="0.14" stroke="#8b7cff" stroke-opacity="0.5"/>
-        <text x="45" y="21" text-anchor="middle">.NET</text>
-      </g>
-      <g transform="translate(487 278)">
-        <rect width="70" height="32" rx="16" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.5"/>
+      <g transform="translate(371 278)">
+        <rect width="70" height="32" rx="16" fill="#22d3ee" fill-opacity="0.14" stroke="#22d3ee" stroke-opacity="0.6"/>
         <text x="35" y="21" text-anchor="middle">Go</text>
       </g>
-      <g transform="translate(569 278)">
+      <g transform="translate(453 278)">
+        <rect width="118" height="32" rx="16" fill="#8b7cff" fill-opacity="0.12" stroke="#8b7cff" stroke-opacity="0.5"/>
+        <text x="59" y="21" text-anchor="middle">PostgreSQL</text>
+      </g>
+      <g transform="translate(583 278)">
         <rect width="80" height="32" rx="16" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.5"/>
         <text x="40" y="21" text-anchor="middle">Rust</text>
       </g>
-      <g transform="translate(661 278)">
+      <g transform="translate(675 278)">
         <rect width="154" height="32" rx="16" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.5"/>
         <text x="77" y="21" text-anchor="middle">LLM agents ✦</text>
       </g>

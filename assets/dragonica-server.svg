@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Dragonica Server — MMO game server rewritten in Go: binary protocol, actor per map, NATS JetStream">
+  <title>Dragonica Server — MMO game server rewritten in Go: binary protocol, actor per map, NATS JetStream</title>
+  <defs>
+    <linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1124"/>
+      <stop offset="1" stop-color="#070a14"/>
+    </linearGradient>
+    <linearGradient id="dborder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="dhalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#db2777" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#db2777" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="dglow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="dclip"><rect width="900" height="300" rx="20"/></clipPath>
+    <clipPath id="hexclip"><rect x="548" y="40" width="96" height="220"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .pill rect { fill-opacity: .12; stroke-opacity: .55; }
+      .pill text { font-size: 13px; fill: #e2e6ff; }
+      .edge { stroke-dasharray: 3 7; animation: flow 1.6s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -40 } }
+      .hex { animation: scroll 6s linear infinite; }
+      @keyframes scroll { from { transform: translateY(0) } to { transform: translateY(-120px) } }
+      .actor { animation: hit 2.4s ease-in-out infinite; }
+      .a2 { animation-delay: .6s } .a3 { animation-delay: 1.2s } .a4 { animation-delay: 1.8s }
+      @keyframes hit { 0%,100% { stroke-opacity: .45 } 12% { stroke-opacity: 1 } }
+      .actor-label { font-size: 12px; fill: #c9d1ff; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#dclip)">
+    <rect width="900" height="300" fill="url(#dbg)"/>
+    <circle cx="725" cy="150" r="190" fill="url(#dhalo)"/>
+
+    <!-- text block -->
+    <text class="mono" x="40" y="58" font-size="13" fill="#8b93b8" letter-spacing="3">FEATURED · GO SYSTEMS</text>
+    <text class="sans" x="40" y="108" font-size="44" font-weight="800" fill="#ffffff">Dragonica Server</text>
+    <text class="sans" x="40" y="148" font-size="18" fill="#c9d1ff">An MMO server rewritten in Go from scratch.</text>
+    <text class="sans" x="40" y="174" font-size="18" fill="#c9d1ff">Speaks the original client's binary protocol;</text>
+    <text class="sans" x="40" y="200" font-size="18" fill="#c9d1ff">one goroutine actor per map, NATS for events.</text>
+
+    <g class="mono pill">
+      <g transform="translate(40 230)"><rect width="79" height="28" rx="14" fill="#22d3ee" stroke="#22d3ee"/><text x="39.5" y="19" text-anchor="middle">Go 1.27</text></g>
+      <g transform="translate(127 230)"><rect width="79" height="28" rx="14" fill="#f472b6" stroke="#f472b6"/><text x="39.5" y="19" text-anchor="middle">68K LOC</text></g>
+      <g transform="translate(214 230)"><rect width="133" height="28" rx="14" fill="#8b7cff" stroke="#8b7cff"/><text x="66.5" y="19" text-anchor="middle">NATS JetStream</text></g>
+      <g transform="translate(355 230)"><rect width="102" height="28" rx="14" fill="#60a5fa" stroke="#60a5fa"/><text x="51" y="19" text-anchor="middle">PostgreSQL</text></g>
+    </g>
+
+    <!-- incoming packet bytes -->
+    <g clip-path="url(#hexclip)">
+      <g class="hex mono" font-size="11" fill="#f472b6" fill-opacity="0.75">
+        <text x="552" y="60">1A 00 3F 02</text><text x="552" y="80">C4 9E 11 7B</text>
+        <text x="552" y="100">00 08 A2 5D</text><text x="552" y="120">3F 6C 01 E0</text>
+        <text x="552" y="140">7B 22 9A 04</text><text x="552" y="160">D1 00 1A 3C</text>
+        <text x="552" y="180">1A 00 3F 02</text><text x="552" y="200">C4 9E 11 7B</text>
+        <text x="552" y="220">00 08 A2 5D</text><text x="552" y="240">3F 6C 01 E0</text>
+        <text x="552" y="260">7B 22 9A 04</text><text x="552" y="280">D1 00 1A 3C</text>
+        <text x="552" y="300">1A 00 3F 02</text><text x="552" y="320">C4 9E 11 7B</text>
+        <text x="552" y="340">00 08 A2 5D</text><text x="552" y="360">3F 6C 01 E0</text>
+        <text x="552" y="380">7B 22 9A 04</text><text x="552" y="400">D1 00 1A 3C</text>
+      </g>
+    </g>
+
+    <!-- gateway -> grounds -->
+    <g stroke-width="1.5" fill="none" stroke="#22d3ee" stroke-opacity="0.6">
+      <path class="edge" d="M712 150 C 745 150, 750 66, 780 66"/>
+      <path class="edge" d="M712 150 C 745 150, 750 122, 780 122"/>
+      <path class="edge" d="M712 150 C 745 150, 750 178, 780 178"/>
+      <path class="edge" d="M712 150 C 745 150, 750 234, 780 234"/>
+    </g>
+    <path d="M644 150 L652 150" stroke="#f472b6" stroke-width="1.5"/>
+
+    <g filter="url(#dglow)">
+      <circle r="3.5" fill="#67e8f9"><animateMotion dur="2.4s" repeatCount="indefinite" path="M712 150 C 745 150, 750 66, 780 66"/></circle>
+      <circle r="3.5" fill="#67e8f9"><animateMotion dur="2.4s" begin=".6s" repeatCount="indefinite" path="M712 150 C 745 150, 750 122, 780 122"/></circle>
+      <circle r="3.5" fill="#67e8f9"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M712 150 C 745 150, 750 178, 780 178"/></circle>
+      <circle r="3.5" fill="#67e8f9"><animateMotion dur="2.4s" begin="1.8s" repeatCount="indefinite" path="M712 150 C 745 150, 750 234, 780 234"/></circle>
+    </g>
+
+    <!-- gateway node -->
+    <rect x="652" y="124" width="60" height="52" rx="12" fill="#0d1124" stroke="#f472b6" stroke-width="1.5"/>
+    <text class="mono" x="682" y="146" font-size="11" font-weight="700" fill="#ffffff" text-anchor="middle">gate</text>
+    <text class="mono" x="682" y="162" font-size="10" fill="#f9a8d4" text-anchor="middle">:11002</text>
+
+    <!-- ground actors -->
+    <g class="mono">
+      <rect class="actor" x="780" y="50" width="92" height="32" rx="9" fill="#0d1124" stroke="#22d3ee" stroke-width="1.5"/>
+      <text class="actor-label" x="826" y="70" text-anchor="middle">Ground #1</text>
+      <rect class="actor a2" x="780" y="106" width="92" height="32" rx="9" fill="#0d1124" stroke="#22d3ee" stroke-width="1.5"/>
+      <text class="actor-label" x="826" y="126" text-anchor="middle">Ground #2</text>
+      <rect class="actor a3" x="780" y="162" width="92" height="32" rx="9" fill="#0d1124" stroke="#22d3ee" stroke-width="1.5"/>
+      <text class="actor-label" x="826" y="182" text-anchor="middle">Ground #3</text>
+      <rect class="actor a4" x="780" y="218" width="92" height="32" rx="9" fill="#0d1124" stroke="#22d3ee" stroke-width="1.5"/>
+      <text class="actor-label" x="826" y="238" text-anchor="middle">Ground #4</text>
+    </g>
+    <text class="mono" x="826" y="276" font-size="10" fill="#8b93b8" text-anchor="middle">goroutine per map</text>
+
+    <rect x="0.5" y="0.5" width="899" height="299" rx="20" fill="none" stroke="url(#dborder)" stroke-opacity="0.55"/>
+  </g>
+</svg>

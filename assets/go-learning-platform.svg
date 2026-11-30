@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Go Learning Platform — self-hosted Go API with PostgreSQL, Keycloak, MinIO and Judge0">
+  <title>Go Learning Platform — self-hosted Go API with PostgreSQL, Keycloak, MinIO and Judge0</title>
+  <defs>
+    <linearGradient id="gbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1124"/>
+      <stop offset="1" stop-color="#070a14"/>
+    </linearGradient>
+    <linearGradient id="gborder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b7cff"/>
+    </linearGradient>
+    <radialGradient id="ghalo" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#00add8" stop-opacity="0.40"/>
+      <stop offset="1" stop-color="#00add8" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="gglow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="gclip"><rect width="900" height="300" rx="20"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .pill rect { fill-opacity: .12; stroke-opacity: .55; }
+      .pill text { font-size: 13px; fill: #e2e6ff; }
+      .edge { stroke-dasharray: 4 6; animation: flow 2.2s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -40 } }
+      .svc rect { fill: #0d1124; stroke-opacity: .7; }
+      .svc text { font-size: 12px; fill: #c9d1ff; }
+      .core { animation: core 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes core { 0%,100% { opacity: .55 } 50% { opacity: 1 } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#gclip)">
+    <rect width="900" height="300" fill="url(#gbg)"/>
+    <circle cx="715" cy="150" r="190" fill="url(#ghalo)"/>
+
+    <!-- text block -->
+    <text class="mono" x="40" y="58" font-size="13" fill="#8b93b8" letter-spacing="3">FEATURED · GO BACKEND</text>
+    <text class="sans" x="40" y="108" font-size="40" font-weight="800" fill="#ffffff">Go Learning Platform</text>
+    <text class="sans" x="40" y="148" font-size="18" fill="#c9d1ff">Self-hosted platform for learning Go and backend:</text>
+    <text class="sans" x="40" y="174" font-size="18" fill="#c9d1ff">courses, in-browser practice graded in a sandbox,</text>
+    <text class="sans" x="40" y="200" font-size="18" fill="#c9d1ff">progress, community. One <tspan class="mono" font-size="16" fill="#22d3ee">make up</tspan> starts it all.</text>
+
+    <g class="mono pill">
+      <g transform="translate(40 230)"><rect width="79" height="28" rx="14" fill="#22d3ee" stroke="#22d3ee"/><text x="39.5" y="19" text-anchor="middle">Go 1.26</text></g>
+      <g transform="translate(127 230)"><rect width="102" height="28" rx="14" fill="#60a5fa" stroke="#60a5fa"/><text x="51" y="19" text-anchor="middle">PostgreSQL</text></g>
+      <g transform="translate(237 230)"><rect width="125" height="28" rx="14" fill="#f472b6" stroke="#f472b6"/><text x="62.5" y="19" text-anchor="middle">Keycloak OIDC</text></g>
+      <g transform="translate(370 230)"><rect width="133" height="28" rx="14" fill="#a3e635" stroke="#a3e635"/><text x="66.5" y="19" text-anchor="middle">Testcontainers</text></g>
+    </g>
+
+    <!-- architecture -->
+    <g stroke-width="1.5" fill="none">
+      <path class="edge" d="M715 150 L612 72" stroke="#60a5fa" stroke-opacity="0.7"/>
+      <path class="edge" d="M715 150 L818 72" stroke="#f472b6" stroke-opacity="0.7"/>
+      <path class="edge" d="M715 150 L612 228" stroke="#f59e0b" stroke-opacity="0.7"/>
+      <path class="edge" d="M715 150 L818 228" stroke="#a3e635" stroke-opacity="0.7"/>
+    </g>
+
+    <!-- request packets -->
+    <g filter="url(#gglow)">
+      <circle r="3.5" fill="#60a5fa"><animateMotion dur="1.8s" repeatCount="indefinite" path="M715 150 L612 72 L715 150"/></circle>
+      <circle r="3.5" fill="#f472b6"><animateMotion dur="2.4s" begin=".4s" repeatCount="indefinite" path="M715 150 L818 72 L715 150"/></circle>
+      <circle r="3.5" fill="#f59e0b"><animateMotion dur="2.1s" begin=".9s" repeatCount="indefinite" path="M715 150 L612 228 L715 150"/></circle>
+      <circle r="3.5" fill="#a3e635"><animateMotion dur="2.7s" begin="1.3s" repeatCount="indefinite" path="M715 150 L818 228 L715 150"/></circle>
+    </g>
+
+    <g class="mono svc" text-anchor="middle">
+      <g transform="translate(560 54)"><rect width="104" height="34" rx="10" stroke="#60a5fa"/><text x="52" y="22">PostgreSQL</text></g>
+      <g transform="translate(766 54)"><rect width="104" height="34" rx="10" stroke="#f472b6"/><text x="52" y="22">Keycloak</text></g>
+      <g transform="translate(560 212)"><rect width="104" height="34" rx="10" stroke="#f59e0b"/><text x="52" y="22">MinIO · S3</text></g>
+      <g transform="translate(766 212)"><rect width="104" height="34" rx="10" stroke="#a3e635"/><text x="52" y="22">Judge0</text></g>
+    </g>
+
+    <!-- Go API core -->
+    <rect class="core" x="633" y="122" width="164" height="56" rx="14" fill="#22d3ee" fill-opacity="0.18" filter="url(#gglow)"/>
+    <rect x="635" y="124" width="160" height="52" rx="13" fill="#0d1124" stroke="#22d3ee" stroke-width="1.5"/>
+    <text class="mono" x="715" y="147" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Go API</text>
+    <text class="mono" x="715" y="165" font-size="11" fill="#67e8f9" text-anchor="middle">net/http · pgx · sqlc</text>
+
+    <rect x="0.5" y="0.5" width="899" height="299" rx="20" fill="none" stroke="url(#gborder)" stroke-opacity="0.55"/>
+  </g>
+</svg>

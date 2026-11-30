@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="alxshmrv — AI-native software engineer"/>
+<img src="./assets/header.svg" width="100%" alt="alxshmrv — Go backend engineer"/>
 
 <a href="https://github.com/alxshmrv">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=8B7CFF&center=true&vCenter=true&width=720&lines=Building+products+end-to-end+with+AI+agents;C%23+%2F+.NET+%C2%B7+Go+%C2%B7+Rust+%C2%B7+TypeScript;From+idea+%E2%86%92+production%2C+solo;%D0%A1%D0%B5%D0%B9%D1%87%D0%B0%D1%81%3A+%D0%9C%D0%B0%D1%8F%D0%BA+%2B+fitness+SaaS" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=720&lines=Go+backend+engineer;Go+%C2%B7+PostgreSQL+%C2%B7+NATS+%C2%B7+Docker;APIs%2C+protocols%2C+concurrency;Rust+on+the+side+%C2%B7+LLM+agents+in+the+loop" alt="Go backend engineer · Go, PostgreSQL, NATS, Docker · APIs, protocols, concurrency · Rust on the side, LLM agents in the loop"/>
 </a>
 
 <p>
@@ -16,29 +16,53 @@
 
 ## `$ whoami`
 
-<img src="./assets/terminal.svg" width="100%" alt="whoami: software engineer who ships products end-to-end with AI agents. Now: fitness SaaS (.NET), Маяк (Rust + Tauri), Go game-server internals, a Godot game."/>
+<img src="./assets/terminal.svg" width="100%" alt="whoami: Go backend engineer — APIs, distributed systems, PostgreSQL. Now: go-learning-platform (Go API with pgx/sqlc, OIDC, Testcontainers), dragonica-server (MMO server in Go: binary protocol, actors, NATS), Маяк (Rust + Tauri), a production fitness SaaS (C#/.NET API, mobile, payments). Workflow: Claude Code + Codex, LLM agents, MCP."/>
 
-## `$ ls ~/stack`
+## `$ go run ./featured`
+
+<a href="https://github.com/alxshmrv/go-learning-platform">
+  <img src="./assets/go-learning-platform.svg" width="100%" alt="Go Learning Platform — self-hosted platform for learning Go. Go 1.26 API with net/http, pgx and sqlc; PostgreSQL, Keycloak OIDC, MinIO, Judge0; Testcontainers, fuzzing and race tests in CI."/>
+</a>
+
+<a href="https://github.com/alxshmrv/dragonica-server">
+  <img src="./assets/dragonica-server.svg" width="100%" alt="Dragonica Server — an MMO server rewritten in Go from scratch: the original client's binary protocol, one goroutine actor per map, NATS JetStream, PostgreSQL. 68K lines of Go."/>
+</a>
+
+## `$ cargo run --bin side-project`
+
+<a href="https://github.com/alxshmrv/mayak">
+  <img src="./assets/mayak.svg" width="100%" alt="Маяк — local-first Wi-Fi trust center for macOS and Windows. Rust, Tauri 2, React, MIT."/>
+</a>
+
+## `$ go list -m all`
 
 <table>
   <tr>
-    <td align="center" width="25%"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=cs,dotnet,go,rust,postgres,redis,docker,nginx&perline=8" alt="C#, .NET, Go, Rust, PostgreSQL, Redis, Docker, Nginx"/></td>
+    <td align="center" width="22%"><b>Go &amp; backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=go,postgres,redis,rabbitmq,docker,nginx,linux&perline=8" alt="Go, PostgreSQL, Redis, RabbitMQ, Docker, Nginx, Linux"/><br/>
+      <img src="https://img.shields.io/badge/NATS_JetStream-27AAE1?style=flat-square&logo=natsdotio&logoColor=white" alt="NATS JetStream"/>
+      <img src="https://img.shields.io/badge/pgx_%2B_sqlc-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgx + sqlc"/>
+      <img src="https://img.shields.io/badge/golangci--lint-00ADD8?style=flat-square&logo=go&logoColor=white" alt="golangci-lint"/>
+      <img src="https://img.shields.io/badge/Keycloak_OIDC-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" alt="Keycloak OIDC"/>
+      <img src="https://img.shields.io/badge/Testcontainers-291A3F?style=flat-square&logo=testcontainers&logoColor=white" alt="Testcontainers"/>
+      <img src="https://img.shields.io/badge/S3_%2F_MinIO-C72E49?style=flat-square&logo=minio&logoColor=white" alt="S3 / MinIO"/>
+    </td>
   </tr>
   <tr>
-    <td align="center"><b>Frontend & apps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,react,tauri,vite,tailwind,kotlin,androidstudio,apple&perline=8" alt="TypeScript, React, Tauri, Vite, Tailwind, Kotlin, Android Studio, Apple"/></td>
+    <td align="center"><b>Infra &amp; tooling</b></td>
+    <td><img src="https://skillicons.dev/icons?i=githubactions,git,cloudflare,grafana,prometheus,py&perline=8" alt="GitHub Actions, Git, Cloudflare, Grafana, Prometheus, Python"/></td>
   </tr>
   <tr>
-    <td align="center"><b>Gamedev & 3D</b></td>
-    <td><img src="https://skillicons.dev/icons?i=godot,unity,blender&perline=8" alt="Godot, Unity, Blender"/></td>
+    <td align="center"><b>Rust</b></td>
+    <td><img src="https://skillicons.dev/icons?i=rust,tauri,wasm&perline=8" alt="Rust, Tauri, WebAssembly"/></td>
   </tr>
   <tr>
-    <td align="center"><b>Tooling</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,githubactions,linux,py,cloudflare&perline=8" alt="Git, GitHub Actions, Linux, Python, Cloudflare"/></td>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,vue,react,vite,tailwind&perline=8" alt="TypeScript, Vue, React, Vite, Tailwind"/></td>
   </tr>
   <tr>
-    <td align="center"><b>AI</b></td>
+    <td align="center"><b>LLM agents</b></td>
     <td>
       <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
       <img src="https://img.shields.io/badge/Codex-111111?style=for-the-badge&logo=gnometerminal&logoColor=white" alt="Codex"/>
@@ -47,12 +71,6 @@
     </td>
   </tr>
 </table>
-
-## `$ open ./featured`
-
-<a href="https://github.com/alxshmrv/mayak">
-  <img src="./assets/mayak.svg" width="100%" alt="Маяк — local-first Wi-Fi trust center for macOS and Windows. Rust, Tauri 2, React, MIT."/>
-</a>
 
 ## `$ git log --graph`
 
@@ -65,7 +83,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alxshmrv&layout=compact&langs_count=6&hide=html,css,objective-c,dockerfile,shell,batchfile&bg_color=0d1124&title_color=8b7cff&text_color=c9d1ff&border_color=8b7cff&border_radius=16&card_width=420" width="420" alt="top languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alxshmrv&layout=compact&langs_count=6&hide=html,css,scss,objective-c,dockerfile,shell,batchfile,makefile,plpgsql,ruby&exclude_repo=alxshmrv,alxshmrv.github.io&bg_color=0d1124&title_color=8b7cff&text_color=c9d1ff&border_color=8b7cff&border_radius=16&card_width=420" width="420" alt="top languages"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&reversal=true&color=0:f472b6,50:22d3ee,100:8b7cff" width="100%" alt=""/>
